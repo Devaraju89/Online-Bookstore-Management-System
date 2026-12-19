@@ -31,4 +31,16 @@ This repository is used to manage project requirements, tasks, milestones, and d
 - Book catalog requirement documentation
 - Customer management planning
 - Order management planning
-- Inventory tracking requirements
+- Inventory tracking requirements😢
+
+
+
+
+## Project Activities
+- Identify bookstore requirements.
+- Organize book catalog information.
+- Plan customer management activities.
+- Define order tracking requirements.
+- Review inventory management requirements.
+
+
