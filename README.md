@@ -22,3 +22,13 @@ The Online Bookstore Management System is a project focused on managing an onlin
 
 ## Project Management
 This repository is used to manage project requirements, tasks, milestones, and documentation using GitHub.
+
+
+
+
+
+## Project Deliverables
+- Book catalog requirement documentation
+- Customer management planning
+- Order management planning
+- Inventory tracking requirements
